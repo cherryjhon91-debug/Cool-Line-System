@@ -844,3 +844,70 @@ a.stat:hover { border-color: var(--line-strong); color: var(--text); }
   .table td > * { min-width: 0; }
 }
 @media (max-width: 640px) { .table .cell-stack { display: block; text-align: right; } .table .cell-stack .badge { margin-top: 4px; } }
+
+/* ---- Phone & small-tablet fit: nothing off-screen, photos and products always visible ----- */
+@media (max-width: 900px) {
+  /* The unveil/fade-in effects kept photos hidden (and never downloaded) on phones. */
+  .wipe { clip-path: none !important; }
+  .product-card, .service-card, .category-grid > *, .why-card, .testimonial, .steps li, .mosaic > * { opacity: 1 !important; transform: none !important; }
+  .area-inner, .two-col, .pdp, .pdp-details, .shop-layout, .contact-layout, .booking-layout { grid-template-columns: minmax(0, 1fr); }
+  .area-inner > *, .two-col > *, .shop-layout > * { min-width: 0; }
+  .mobile-nav { padding-bottom: 110px; }
+}
+@media (max-width: 640px) {
+  .section { padding: 56px 0; }
+  .section-head { margin-bottom: 28px; }
+  .header-inner { gap: 10px; }
+  .hero { padding-bottom: 110px; }
+  .hero-scroll { display: none; }
+  .hero-tags { margin-top: 26px; }
+  .page-hero { min-height: 0; padding: calc(var(--header-h) + 48px) 0 44px; }
+  .page-hero.compact { min-height: 0; padding-bottom: 36px; }
+  .pin-check { max-width: none; padding-left: 14px; }
+  .pin-check input { width: 100%; }
+  .pin-check .btn { flex-shrink: 0; }
+  .fine { display: block; }
+  .fine svg { vertical-align: -2px; }
+  .price-line b { text-align: right; }
+
+  /* Store: search on its own row, filter and sort side by side, swipeable categories. */
+  .cat-tabs { flex-wrap: nowrap; overflow-x: auto; margin-inline: -14px; padding-inline: 14px; scrollbar-width: none; }
+  .cat-tabs::-webkit-scrollbar { display: none; }
+  .cat-tabs a { white-space: nowrap; flex-shrink: 0; }
+  .shop-toolbar { gap: 10px; }
+  .shop-toolbar .search-box { flex: 1 0 100%; min-width: 0; }
+  .shop-toolbar .btn, .shop-toolbar select { flex: 1 1 0; min-width: 0; height: 46px; }
+
+  /* Products two per row. */
+  .product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .product-card { border-radius: 16px; }
+  .product-body { padding: 11px 11px 12px; }
+  .product-meta { flex-direction: column; gap: 3px; font-size: 0.72rem; margin-bottom: 4px; }
+  .product-meta span { overflow-wrap: anywhere; }
+  .product-body h3 { font-size: 0.9rem; margin-bottom: 6px; }
+  .product-chips { gap: 4px; margin-bottom: 8px; }
+  .product-chips span { font-size: 0.68rem; padding: 2px 7px; }
+  .price-row { flex-wrap: wrap; gap: 2px 8px; }
+  .price-row b { font-size: 1.12rem; }
+  .product-foot { flex-direction: column; align-items: stretch; margin-top: 8px; padding-top: 9px; font-size: 0.72rem; }
+  .product-actions .btn { padding: 6px 8px; font-size: 0.76rem; white-space: nowrap; }
+  .product-actions .btn-ghost { flex: 1; min-width: 0; }
+  .product-flags { top: 8px; left: 8px; max-width: calc(100% - 56px); }
+  .product-flags .badge { font-size: 0.58rem; padding: 3px 7px; letter-spacing: 0.02em; }
+  .wish-btn { top: 6px; right: 6px; }
+  .pdp-actions .btn { min-width: 0; padding-inline: 12px; }
+
+  /* Footer: link lists side by side. */
+  .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 16px; }
+  .footer-brand, .footer-contact { grid-column: 1 / -1; }
+  .footer-contact span { padding: 6px 0; }
+}
+@media (max-width: 380px) {
+  .header-actions { gap: 5px; }
+  .header-actions .icon-btn { min-width: 40px; padding: 0; }
+  .brand { gap: 8px; }
+  .brand-mark { width: 34px; height: 34px; }
+  .brand-text { font-size: 0.76rem; letter-spacing: 0.08em; }
+  .hero h1 { font-size: 2.25rem; }
+  .hero-cta .btn { width: 100%; padding-inline: 14px; white-space: normal; }
+}
