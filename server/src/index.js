@@ -45,7 +45,7 @@ app.use(helmet({
     },
   } : false,
 }));
-const origins = (process.env.CLIENT_ORIGIN || 'http://localhost:5173').split(',').map(s => s.trim());
+const origins = (process.env.CLIENT_ORIGIN || process.env.RENDER_EXTERNAL_URL || 'http://localhost:5173').split(',').map(s => s.trim());
 app.use(cors({ origin: origins, credentials: true }));
 app.use(morgan(isProd ? 'combined' : 'dev'));
 app.use(cookieParser());

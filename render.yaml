@@ -1,0 +1,43 @@
+# Render Blueprint: deploys Cool Line System straight from GitHub.
+# Every push to the main branch redeploys automatically.
+# One web service runs the API and serves the built website (same origin).
+services:
+  - type: web
+    name: cool-line-system
+    runtime: node
+    region: singapore            # closest Render region to Hyderabad
+    plan: starter                # needed for the persistent disk below (the database lives there)
+    branch: main
+    autoDeploy: true
+    buildCommand: npm ci --prefix server && npm ci --prefix client --include=dev && npm run build --prefix client
+    startCommand: npm start --prefix server
+    healthCheckPath: /api/health
+    disk:
+      name: coolline-data
+      mountPath: /var/data       # survives restarts and redeploys
+      sizeGB: 1
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: "22"
+      - key: TRUST_PROXY
+        value: "1"
+      - key: DATABASE_PATH
+        value: /var/data/coolline.db
+      - key: UPLOAD_DIR
+        value: /var/data/uploads
+      - key: JWT_SECRET
+        generateValue: true      # Render creates a long random secret
+      - key: SEED_DEMO
+        value: "true"            # labelled DEMO listings until real stock is added
+      - key: ADMIN_EMAIL
+        sync: false              # you type these in Render when deploying
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: RAZORPAY_KEY_ID
+        sync: false
+      - key: RAZORPAY_KEY_SECRET
+        sync: false
+      - key: RAZORPAY_WEBHOOK_SECRET
+        sync: false
