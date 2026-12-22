@@ -1,0 +1,50 @@
+[
+  {
+    "file": "/assets/hero/hero-showroom-warm-generated.webp",
+    "thumb": "/assets/hero/hero-showroom-warm-generated-sm.webp",
+    "subject": "side-by-side refrigerator, split AC and front-load washing machine in a warm-lit showroom",
+    "alt": "A side-by-side refrigerator, a wall-mounted split air conditioner and a front-load washing machine in a dark showroom with warm amber backlighting",
+    "source": "AI-generated image supplied by Cool Line System; brand marks blurred",
+    "ai_generated": true
+  },
+  {
+    "file": "/assets/hero/hero-appliances-generated.webp",
+    "thumb": "/assets/hero/hero-appliances-generated-sm.webp",
+    "subject": "side-by-side refrigerator, split AC and front-load washing machine in a dark studio",
+    "alt": "A side-by-side refrigerator, a wall-mounted split air conditioner and a front-load washing machine lit with electric-blue light in a dark studio",
+    "source": "AI-generated image supplied by Cool Line System; brand marks blurred, colour-graded to brand blue",
+    "ai_generated": true
+  },
+  {
+    "file": "/assets/banners/ac-split-system-generated.webp",
+    "thumb": "/assets/banners/ac-split-system-generated-sm.webp",
+    "subject": "split AC indoor unit and outdoor compressor unit",
+    "alt": "A split air conditioner indoor unit mounted on a dark wall above its outdoor compressor unit",
+    "source": "AI-generated image supplied by Cool Line System; brand marks blurred",
+    "ai_generated": true
+  },
+  {
+    "file": "/assets/banners/refrigerator-french-door-generated.webp",
+    "thumb": "/assets/banners/refrigerator-french-door-generated-sm.webp",
+    "subject": "French-door refrigerator in a dark kitchen",
+    "alt": "A stainless-steel French-door refrigerator with two freezer drawers in a dark modern kitchen",
+    "source": "AI-generated image supplied by Cool Line System",
+    "ai_generated": true
+  },
+  {
+    "file": "/assets/banners/washing-machine-front-load-generated.webp",
+    "thumb": "/assets/banners/washing-machine-front-load-generated.webp",
+    "subject": "front-load washing machine",
+    "alt": "A graphite front-load washing machine with an illuminated drum in a dark room",
+    "source": "AI-generated image supplied by Cool Line System",
+    "ai_generated": true
+  },
+  {
+    "file": "/assets/assembly/washing-machine-exploded-generated.webp",
+    "thumb": "/assets/assembly/washing-machine-exploded-generated.webp",
+    "subject": "exploded view of a front-load washing machine",
+    "alt": "Exploded view of a front-load washing machine showing the cabinet panels, door, drum, belt pulley, motor, pump and hoses",
+    "source": "AI-generated illustration supplied by Cool Line System",
+    "ai_generated": true
+  }
+]
